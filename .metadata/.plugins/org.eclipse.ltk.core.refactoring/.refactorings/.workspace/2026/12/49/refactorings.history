@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Delete resource &apos;Hibernate_XML_DayOne&apos;" deleteContents="false" description="Delete resource &apos;Hibernate_XML_DayOne&apos;" element1="/Hibernate_XML_DayOne" flags="7" id="org.eclipse.ltk.core.refactoring.delete.resources" resources="1" stamp="1796314873032"/>
+</session>
